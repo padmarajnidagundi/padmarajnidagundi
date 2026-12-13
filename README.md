@@ -1,5 +1,5 @@
 # Hi, I'm Padmaraj Nidagundi
-AI Quality & Agent Reliability Engineer. Since 2025 I've been building AI-powered QA workflows with Claude Code, GitHub Copilot, MCP and agentic development environments.
+AI Quality & Agent Reliability Engineer. I've been building AI-powered QA workflows with Claude Code, GitHub Copilot, MCP and agentic development environments.
 
 I help teams ship LLM, RAG and agentic products that are reliable, safe and ready for production.
 
